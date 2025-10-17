@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Divya Roy — Portfolio</title>
+    <meta name="description" content="Divya Roy — Graphic Designer & Social Media Manager Portfolio" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="logo-mark" aria-hidden="true">D</span>
+          <span class="brand-text">Divya Roy</span>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#portfolio-section">Portfolio</a>
+          <a href="#about-section">About</a>
+          <a href="#footer">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- hero-section -->
+    <section id="hero-section" class="hero-section">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Elegant visuals. Strategic storytelling.</h1>
+          <p>
+            I’m Divya Roy — a graphic designer and social media manager crafting
+            elevated brands with intention. From art direction to content systems,
+            I bring a high-end, feminine aesthetic to every touchpoint.
+          </p>
+          <a class="primary-cta" href="#portfolio-section">VIEW PORTFOLIO</a>
+        </div>
+        <div class="hero-art">
+          <div class="hero-shape"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- portfolio-section -->
+    <section id="portfolio-section" class="portfolio-section" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <h2 id="portfolio-heading">Selected Work</h2>
+
+        <div class="filters" role="tablist" aria-label="Portfolio Filters">
+          <button class="filter-btn active" role="tab" aria-selected="true" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" aria-pressed="false" data-filter="graphic">Graphic Design</button>
+          <button class="filter-btn" role="tab" aria-selected="false" aria-pressed="false" data-filter="social">Social Media Stats</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-item" data-category="graphic">
+            <div class="project-cover project-pinterest"></div>
+            <div class="project-meta">
+              <a href="https://www.behance.net/gallery/236548043/Aesthetic-Pinterest-Posts">
+              <h3>Pinterest Posts</h3>
+              </a>
+              <p>Aesthetic Pinterest Post Designs</p>
+            </div>
+          </article>
+          <article class="project-item" data-category="graphic">
+            <div class="project-cover project-youtube"></div>
+            <div class="project-meta">
+              <a href="https://www.behance.net/gallery/236541621/Aesthetic-Thumbnails-for-a-Cooking-Channel">
+              <h3>Youtube Thumbnails</h3>
+              </a>
+              <p>Simple and Modern Youtube Thumbnails</p>
+            </div>
+          </article>
+          <article class="project-item" data-category="social">
+            <div class="project-cover project-growth"></div>
+            <div class="project-meta">
+              <a href="https://drive.google.com/drive/folders/1L7VOU0u0SLbRjnkodl4cy_tt0uk9Ymfg">
+              <h3>Social Media Growth Stats</h3>
+              </a>
+              <p>Social Media Growth Stats Through Strategic Posting</p>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- about-section -->
+    <section id="about-section" class="about-section">
+      <div class="container about-inner">
+        <div class="about-image" aria-hidden="true"></div>
+        <div class="about-copy">
+          <h2>About Divya Roy</h2>
+          <p>
+            With a background spanning graphic design and holistic social strategy,
+            I help brands distill their essence into compelling, cohesive visuals.
+            My process blends refined taste with thoughtful systems so your brand
+            feels both artful and effective.
+          </p>
+          <ul class="about-list">
+            <li>Brand identity and art direction</li>
+            <li>Editorial and marketing design</li>
+            <li>Content architecture and growth strategy</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer id="footer" class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="logo-mark" aria-hidden="true">D</span>
+          <span class="brand-text">Divya Roy</span>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:hello@themodernmuse.studio" class="link">divyaa.roy005@gmail.com</a>
+          <div class="socials">
+            <a class="link" href="https://www.instagram.com/diivyaroyy?igsh=MTc2azBwZGg0cGM5dA==" aria-label="Instagram">Instagram</a>
+            
+            <a class="link" href="https://www.behance.net/divyaroy10" aria-label="Behance">Behance</a>
+          </div>
+        </div>
+      </div>
+      <p class="legal">© <span id="year"></span> Divya Roy. All rights reserved.</p>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
